@@ -1,7 +1,7 @@
 body {
     font-family: "Segoe UI", Arial, sans-serif;
-    background-color: black;
-    color: white;
+    background-color: white;
+    color: black;
     margin: 0;
     line-height: 1.6;
     text-align: center
@@ -27,7 +27,7 @@ nav a:hover {
     max-width: 1000px;
     margin: 40px auto;
     padding: 30px;
-    background-color: black;
+    background-color: white;
     border-radius: 10px;
     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
@@ -88,4 +88,10 @@ a {
 
 a:hover {
     color: blue;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: black;
 }
