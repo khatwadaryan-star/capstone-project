@@ -1,9 +1,32 @@
 <!DOCTYPE html>
 <html>
+
 <head>
   <title>Introduction</title>
+
+  <style>
+    #searchInput {
+      width: 100%;
+      max-width: 600px;
+      padding: 10px;
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    .search-result {
+      border-bottom: 1px solid #ccc;
+      padding: 10px 0;
+    }
+
+    .search-result h2 {
+      margin-bottom: 5px;
+    }
+  </style>
+
 </head>
+
 <body>
+
   <nav>
     <a href="index.html">Introduction</a>
     <a href="employees.html">Employees</a>
@@ -13,37 +36,202 @@
     <a href="consumers.html">Consumers</a>
     <a href="about.html">About</a>
   </nav>
+
   <div class="container">
+
     <h1>AI-Driven Job Displacement - The Curated Source Collection</h1>
+
     <h2>Topic Introduction</h2>
+
     <p>
-      Artificial intelligence (AI) is transforming workplaces around the world due to its ability to automate tasks, increase productivity, 
-      and support decision-making across multiple industries. While these advancements can create new opportunities, they also raise 
-      concerns about job displacement as many tasks previously performed by humans become automated.
+      Artificial intelligence (AI) is transforming workplaces around the world due to its ability to
+      automate tasks, increase productivity, and support decision-making across multiple industries.
+      While these advancements can create new opportunities, they also raise concerns about job
+      displacement as many tasks previously performed by humans become automated.
     </p>
+
     <p>
-      The impact of AI on employment is widely discussed. However, information on this topic is often scattered across multiple mediums like 
-      research papers, reports, articles, surveys, etc. Some sources emphasize the benefits of AI, while others focus on the risks, making it
-      difficult for readers to develop a balanced understanding of the issue.
+      The impact of AI on employment is widely discussed. However, information on this topic is often
+      scattered across multiple mediums like research papers, reports, articles, surveys, etc. Some
+      sources emphasize the benefits of AI, while others focus on the risks, making it difficult for
+      readers to develop a balanced understanding of the issue.
     </p>
+
     <p>
-      This website brings together credible sources that examine the topic of AI-driven job displacement from multiple perspectives. The goal is
-      to help the public access reliable information and gain an informed understanding of how AI is affecting the future of work.
+      This website brings together credible sources that examine the topic of AI-driven job
+      displacement from multiple perspectives. The goal is to help the public access reliable
+      information and gain an informed understanding of how AI is affecting the future of work.
     </p>
+
     <h2>Instructions</h2>
+
     <p>
-      Clicking on the blue highlighted words in the navigation bar at the top of each page will navigate the user to the word's 
-      associated pages:
-      <ul>
-        <li>Introduction: Overview of the topic and purpose of this curated source collection.</li>
-        <li>Employees: Sources focused on the stakeholder group of employees.</li>
-        <li>Employers: Sources focused on the stakeholder group of employers.</li>
-        <li>Governments: Sources focused on the stakeholder group of governments.</li>
-        <li>Investors: Sources focused on the stakeholder group of investors.</li>
-        <li>Consumers: Sources focused on the stakeholder group of consumers.</li>
-        <li>About: Information about the creator of this site.</li>
-      </ul>
+      Clicking on the blue highlighted words in the navigation bar at the top of each page will
+      navigate the user to the word's associated pages:
     </p>
+
+    <ul>
+      <li>Introduction: Overview of the topic and purpose of this curated source collection.</li>
+      <li>Employees: Sources focused on the stakeholder group of employees.</li>
+      <li>Employers: Sources focused on the stakeholder group of employers.</li>
+      <li>Governments: Sources focused on the stakeholder group of governments.</li>
+      <li>Investors: Sources focused on the stakeholder group of investors.</li>
+      <li>Consumers: Sources focused on the stakeholder group of consumers.</li>
+      <li>About: Information about the creator of this site.</li>
+    </ul>
+
+    <h2>Search for Sources</h2>
+
+    <p>
+      Search across all sources included on this website by entering keywords related
+      to titles, publishers, or stakeholder groups.
+    </p>
+
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Search all sources..."
+      onkeyup="searchSources()">
+
+    <div id="searchResults"></div>
+
   </div>
+
+  <script>
+
+    const sources = [
+      {
+        stakeholder: "Employees",
+        title: "Half of Americans fear AI could put someone in their household out of work, Reuters/Ipsos poll finds",
+        publisher: "Reuters",
+        url: "https://www.reuters.com/business/world-at-work/half-americans-fear-ai-could-put-someone-their-household-out-work-reutersipsos-2026-06-10/"
+      },
+      {
+        stakeholder: "Employees",
+        title: "The 2025 AI Index Report",
+        publisher: "Stanford HAI",
+        url: "https://hai.stanford.edu/ai-index/2025-ai-index-report"
+      },
+      {
+        stakeholder: "Employees",
+        title: "Goldman Sachs: Generative AI Could Replace 300 Million Jobs",
+        publisher: "AI Business",
+        url: "https://aibusiness.com/nlp/goldman-sachs-generative-ai-could-replace-300-million-jobs"
+      },
+      {
+        stakeholder: "Employers",
+        title: "These Companies Have Already Replaced Workers with AI in 2025 and 2026",
+        publisher: "Tech.co",
+        url: "https://tech.co/news/companies-replace-workers-with-ai"
+      },
+      {
+        stakeholder: "Employers",
+        title: "AI in the workplace: Digital labor and the future of work",
+        publisher: "IBM",
+        url: "https://www.ibm.com/think/topics/ai-in-the-workplace"
+      },
+      {
+        stakeholder: "Employers",
+        title: "Companies Fired Workers For AI. Now They Want Them Back",
+        publisher: "Forbes",
+        url: "https://www.forbes.com/sites/terdawn-deboe/2026/05/21/companies-fired-workers-for-ai-now-they-want-them-back/"
+      },
+      {
+        stakeholder: "Governments",
+        title: "The Future of Jobs Report 2025",
+        publisher: "World Economic Forum",
+        url: "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
+      },
+      {
+        stakeholder: "Governments",
+        title: "AI, Job Displacement, and the WTO: Identifying Legal Gaps and Charting a Worker-Centered Path",
+        publisher: "Yale Journal of International Law",
+        url: "https://yjil.yale.edu/posts/2025-11-10-ai-job-displacement-and-the-wto-identifying-legal-gaps-and-charting-a-worker"
+      },
+      {
+        stakeholder: "Governments",
+        title: "What should governments do about AI and jobs? Hoover experts weigh in",
+        publisher: "Stanford Report",
+        url: "https://news.stanford.edu/stories/2026/03/ai-jobs-training-workplace-governments-policy-response"
+      },
+      {
+        stakeholder: "Investors",
+        title: "How Investors Predict AI Will Transform Labor Markets in 2026 Through Automation and Agent Deployment",
+        publisher: "ChiefAIOfficer",
+        url: "https://chiefaiofficer.com/ai-labor-market-2026-predictions-workforce-transformation/"
+      },
+      {
+        stakeholder: "Investors",
+        title: "AI adoption gains momentum, returns emerge but infra lags: Industry executives",
+        publisher: "The Economic Times",
+        url: "https://economictimes.indiatimes.com/ai-adoption-gains-momentum-returns-emerge-but-infra-lags-industry-executives/articleshow/132015928.cms"
+      },
+      {
+        stakeholder: "Investors",
+        title: "Investors Predict AI Is Coming for Labor in 2026 — Here's What It Means for Your Career",
+        publisher: "MetaIntro",
+        url: "https://www.metaintro.com/blog/investors-predict-ai-coming-for-labor-2026-career-impact"
+      },
+      {
+        stakeholder: "Consumers",
+        title: "The influence of AI on consumer behavior: Shaping choices and preferences in the digital marketplace",
+        publisher: "ScienceDirect",
+        url: "https://www.sciencedirect.com/science/article/pii/S2772941925002169"
+      },
+      {
+        stakeholder: "Consumers",
+        title: "What consumers do and don't want from AI",
+        publisher: "World Economic Forum",
+        url: "https://www.weforum.org/stories/2025/01/ai-consumers-could-vs-should/"
+      },
+      {
+        stakeholder: "Consumers",
+        title: "If AI wipes out jobs, who will buy all the products? The economic risk nobody is talking about",
+        publisher: "The Economic Times",
+        url: "https://economictimes.indiatimes.com/wealth/earn/if-ai-wipes-out-jobs-who-will-buy-all-the-products-the-economic-risk-nobody-is-talking-about/ai-is-coming-for-white-collar-jobs-but-the-full-picture-is-more-complicated/slideshow/131340888.cms"
+      },
+    ];
+
+    function searchSources() {
+
+      let input = document.getElementById("searchInput").value.toLowerCase();
+
+      let results = document.getElementById("searchResults");
+
+      results.innerHTML = "";
+
+      if (input.length === 0) {
+        return;
+      }
+
+      let matches = sources.filter(source =>
+        source.title.toLowerCase().includes(input) ||
+        source.publisher.toLowerCase().includes(input) ||
+        source.stakeholder.toLowerCase().includes(input)
+      );
+
+      if (matches.length === 0) {
+        results.innerHTML = "<p>No matching sources found.</p>";
+        return;
+      }
+
+      matches.forEach(source => {
+
+        results.innerHTML += `
+          <div class="search-result">
+            <h3>${source.title}</h3>
+            <p><strong>Stakeholder:</strong> ${source.stakeholder}</p>
+            <p><strong>Publisher:</strong> ${source.publisher}</p>
+            <p><a href="${source.url}" target="_blank">View Source</a></p>
+          </div>
+        `;
+
+      });
+
+    }
+
+  </script>
+
 </body>
+
 </html>
