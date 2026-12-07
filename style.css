@@ -1,15 +1,15 @@
 body {
     font-family: "Segoe UI", Arial, sans-serif;
-    background-color: #f4f7fb;
-    color: #333333;
+    background-color: white;
+    color: black;
     margin: 0;
     line-height: 1.6;
+    text-align: center
 }
 
 nav {
-    background-color: #1f4e79;
+    background-color: blue;
     padding: 15px;
-    text-align: center;
 }
 
 nav a {
@@ -20,7 +20,7 @@ nav a {
 }
 
 nav a:hover {
-    color: #ffd966;
+    color: yellow;
 }
 
 .container {
@@ -34,12 +34,12 @@ nav a:hover {
 
 h1 {
     text-align: center;
-    color: #1f4e79;
+    color: blue;
     margin-bottom: 30px;
 }
 
 h2 {
-    color: #2f75b5;
+    color: blue;
     border-bottom: 2px solid #d9e2f3;
     padding-bottom: 5px;
 }
@@ -53,8 +53,8 @@ ul {
 }
 
 .source-card {
-    background-color: #f8f9fc;
-    border-left: 5px solid #2f75b5;
+    background-color: white;
+    border-left: 5px solid blue;
     padding: 20px;
     margin: 25px 0;
     border-radius: 5px;
@@ -69,29 +69,29 @@ ul {
     max-width: 700px;
     padding: 12px;
     font-size: 16px;
-    border: 1px solid #cccccc;
+    border: 1px solid white;
     border-radius: 5px;
     margin-bottom: 20px;
 }
 
 .search-result {
-    background-color: #f8f9fc;
+    background-color: white;
     padding: 15px;
     margin-bottom: 15px;
     border-radius: 5px;
-    border-left: 5px solid #2f75b5;
+    border-left: 5px solid blue;
 }
 
 a {
-    color: #2f75b5;
+    color: blue;
 }
 
 a:hover {
-    color: #1f4e79;
+    color: blue;
 }
 
 footer {
     text-align: center;
     padding: 20px;
-    color: #666666;
+    color: black;
 }
